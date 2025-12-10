@@ -1,0 +1,26 @@
+{
+    "joint": {
+        "global": {
+            "statements": 83,
+            "branches": 76,
+            "functions": 85,
+            "lines": 85
+        }
+    },
+    "vectorizer": {
+        "global": {
+            "statements": 82,
+            "branches": 75,
+            "functions": 79,
+            "lines": 83
+        }
+    },
+    "geometry": {
+        "global": {
+            "statements": 85,
+            "branches": 80,
+            "functions": 79,
+            "lines": 86
+        }
+    }
+}
